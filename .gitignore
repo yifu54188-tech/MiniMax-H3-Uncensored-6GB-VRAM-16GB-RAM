@@ -1,0 +1,27 @@
+# Local config & secrets
+config.json
+.env
+*.token
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Models, binaries & generated media
+models/
+weights/
+outputs/
+spill/
+uploads/
+*.safetensors
+*.pth
+*.ckpt
+*.bin
+*.exe
+*.mp4
+*.webm
+*.log
+.DS_Store
+Thumbs.db

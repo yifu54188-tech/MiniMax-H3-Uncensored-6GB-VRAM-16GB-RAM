@@ -1,0 +1,19 @@
+{
+  "tela_bin": "tela",
+  "tela_models_dir": "./models/tela",
+  "tela_cache_dir": "./cache/tela",
+  "spill_dir": "./spill",
+  "output_dir": "./outputs",
+  "ffmpeg_bin": "ffmpeg",
+  "ffprobe_bin": "ffprobe",
+  "default_checkpoint": "minimax-h3-sulphur3-ref2va-int4.safetensors",
+  "default_lora": "minimax_h3_ref2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors:1.0:branch",
+  "vram_budget": "5gb",
+  "ram_budget": "8gb",
+  "default_size": "704x1216",
+  "default_frames": 121,
+  "upscaler_span_path": "./models/upscale_models/2xNomosUni_span_multijpg_ldl.safetensors",
+  "facerestore_dir": "./models/facerestore_models",
+  "codeformer_weight": 0.78,
+  "landmark_sigma": 1.6
+}

@@ -1,0 +1,11 @@
+# Core CLI
+Pillow>=10.0.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+scipy>=1.11.0
+
+# Optional: 1080p Stable Color-Locked Upscaler (install matching CUDA PyTorch separately)
+# torch>=2.2.0
+# spandrel>=0.4.0
+# spandrel-extra-arches>=0.2.0
+# facexlib>=0.3.0
